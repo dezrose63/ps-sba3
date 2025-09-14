@@ -1,0 +1,79 @@
+/* Move the GB left card up closer to the 0GB/1000GB line */
+.fylo-gb-left {
+  position: static !important;
+  display: block;
+  margin: -16px auto 0 auto;
+  left: 0;
+  right: 0;
+  transform: none !important;
+  z-index: 2;
+  max-width: 160px;
+  min-width: 120px;
+  width: auto;
+}
+/* Add margin to inner rectangles for spacing */
+
+:root {
+  --blue-200: hsl(243, 100%, 93%);
+  --grayish-blue: hsl(229, 7%, 55%);
+  --blue-850: hsl(228, 56%, 26%);
+  --blue-950: hsl(229, 57%, 11%);
+  --gradient-start: hsl(6, 100%, 80%);
+  --gradient-end: hsl(335, 100%, 65%);
+}
+
+body {
+  font-family: 'Raleway', Arial, sans-serif;
+  font-weight: 400;
+  background: var(--blue-950);
+}
+
+.image-container {
+  position: relative;
+  background-image: url('./images/bg-mobile.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 100vw;
+  max-width: 375px;
+  min-height: 667px;
+  color: var(--blue-200);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.progress {
+  background: var(--blue-950) !important;
+  border-radius: 8px;
+  overflow: visible;
+}
+
+.progress-bar {
+  border-radius: 8px;
+  position: relative;
+  min-width: 0;
+  font-weight: 700;
+}
+
+/* Floating GB left card */
+.position-absolute.bg-white {
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  border-radius: 10px !important;
+  min-width: 180px;
+  border: none;
+  font-family: 'Raleway', Arial, sans-serif;
+  font-weight: 700;
+}
+
+@media (max-width: 400px) {
+  .image-container {
+    max-width: 100vw;
+    min-height: 100vh;
+  }
+}
+
+.attribution { font-size: 11px; text-align: center; color: var(--grayish-blue); }
+.attribution a { color: hsl(228, 45%, 44%); }
